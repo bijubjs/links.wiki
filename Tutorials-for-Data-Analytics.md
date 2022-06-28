@@ -93,7 +93,7 @@
 * [Wetland Blog, The](https://thewetlandblog.wordpress.com/): Wading through wetlands, GIS and R.
 * [YaRrr! The Pyrates Guide to R](https://bookdown.org/ndphillips/YaRrr/): A/c to the book website, the purpose of this book is to help you learn R from the ground-up.
 
-##[STATA](https://www.stata.com/) Based Resources and Tutorials:
+## [STATA](https://www.stata.com/) Based Resources and Tutorials:
 * [asdoc](https://fintechprofessor.com/2018/01/31/asdoc/): This is the most flexible and easy Stata command for exporting any result output from Stata directly into .doc file. This command can export in .docx and .doc formats. However .docx format file is not compatible with Microsoft word document in Mac. so I recommend generating .doc file. However, .docx is compatible with LibreOffice in Mac as well. asdoc and [esttab](http://repec.org/bocode/e/estout/esttab.html) are two packages that almost can output any Stata results in word and excel file.  Also check [estout for Making regression table in Stata](http://repec.sowi.unibe.ch/stata/estout/).
 * [GLMAMM](http://www.gllamm.org/install.html) from [gllamm.org](http://www.gllamm.org/): The programs gllamm, gllapred and gllasim work in Stata 7, 8, 9, 10, 11, and 12 (Intercooled, SE, and MP) but are fastest from Stata 8. gllamm is even faster using Stata/MP which runs in parallel on multiple processors.
 * [Reporting from Stata](http://repec.sowi.unibe.ch/stata/): This sites hosts Stata packages and commands such as coefplot (plotting regression coefficient and other estimates in Stata), estout (Making regression table in Stata), grstyle (customizing stata graphs made easy), palettes (color palettes, symbol palettes and line pattern palettes for Stata graphics), texdoc (Creating LaTex documents from within Stata), webdoc (Creating HTML or Markdown documents from within Stata). This program is written by [Dr. Ben Jann](https://www.soz.unibe.ch/about_us/people/prof_dr_jann_ben/index_eng.html), University Bern. Comprehensive list of Stata programs developed by Dr. Ben Jann is [here](https://ideas.repec.org/e/pja61.html#software).
@@ -105,14 +105,14 @@
 * [Stata Visual Library](https://worldbank.github.io/stata-visual-library/index.html)
 * [STATA Youtube Channel](https://www.youtube.com/user/statacorp/)
 * [WebDoc: Create HTML or Markdown document in Stata](http://repec.sowi.unibe.ch/stata/webdoc/index.html)
-* SAS Based Resources and Tutorials:
 
+## SAS Based Resources and Tutorials:
 * [SAS Webinar](https://www.sas.com/en_us/webinars.html)
-* SAS Certification Program:
-* [SAS Global Certification Program](https://www.sas.com/en_us/certification.html): This page has several SAS certification programs available on their website. Visit  [FAQs ](https://www.sas.com/en_us/certification/faq.html) for more details.
-* [SAS Base Programming Certification Program](https://www.sas.com/en_us/certification/credentials/foundation-tools/base-programming-specialist.html): One of the SAS Foundational Certification Program.
-* [SAS 9.4 Base programming Exam Content Guide](https://www.sas.com/en_us/certification/exam-content-guides/base-programming-specialist.html).
-* [Six tips to prepare for SAS programming certification](https://blogs.sas.com/content/sastraining/2020/04/15/top-6-recommendations-for-sas-certification-preparation/)
+### SAS Certification Program:
+  * [SAS Global Certification Program](https://www.sas.com/en_us/certification.html): This page has several SAS certification programs available on their website. Visit  [FAQs ](https://www.sas.com/en_us/certification/faq.html) for more details.
+  * [SAS Base Programming Certification Program](https://www.sas.com/en_us/certification/credentials/foundation-tools/base-programming-specialist.html): One of the SAS Foundational Certification Program.
+  * [SAS 9.4 Base programming Exam Content Guide](https://www.sas.com/en_us/certification/exam-content-guides/base-programming-specialist.html).
+  * [Six tips to prepare for SAS programming certification](https://blogs.sas.com/content/sastraining/2020/04/15/top-6-recommendations-for-sas-certification-preparation/)
 * [Structural Equation Modeling in SAS](https://support.sas.com/rnd/app/stat/procedures/StructuralEquations.html)
 * Links to Other Tutorials:
 
