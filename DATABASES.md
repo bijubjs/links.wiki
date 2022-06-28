@@ -1,4 +1,4 @@
-* Links to Data and Databases:
+## Links to Data and Databases:
 
 * [Atlas of Small Town and Rural America, The](https://www.ers.usda.gov/data-products/atlas-of-rural-and-small-town-america/go-to-the-atlas.aspx#.Ug0SrJLVBNp)
 * [Bureau of Economic Analysis](http://www.bea.gov/)
@@ -34,32 +34,32 @@
 * [Worldometer Data Source](https://www.worldometers.info/sources/)
 * [Yahoo! Finance](https://finance.yahoo.com/): Financial and share data for multinational companies.
 * [Zillow Housing Data](https://www.zillow.com/research/)
-* Public Databases from the States of the USA
 
+## Public Databases from the States of the USA
 * [Kentucky Transparency Data](https://transparency.ky.gov/Pages/default.aspx)
 * [Oklahoma Watch](https://oklahomawatch.opalstacked.com/) (Databases related to Oklahoma public salary, crime rate by city, and more)
-* Nepal Based Databases:
 
+## Nepal Based Databases:
 * [Central Bureau of Statistics](https://cbs.gov.np/)
 * [Center for Study of the Labor and Mobility](https://www.ceslam.org/)
 * [National Population and Housing Census 2021](https://censusnepal.cbs.gov.np/Home/Index)
 * [Nepal in Data](https://nepalindata.com/)
-* Geospatial Databases
 
+## Geospatial Databases
 * [Clemson Center for Geospatial technologies](https://www.clemsongis.org/)
 * [Free GIS Datasets:](https://freegisdata.rtwilson.com/?fbclid=IwAR3reBuJqVRkNTP2MkaOgVajInOvOX4UnymmHPDqMpH8khxLMU6A2oOJp00#home) Categorized list of over 500 websites that provides freely available GIS Data.
-* Kentucky Specific Layers Sources:
+#### Kentucky Specific Layers Sources:
 * [Kentucky Geographical Network](http://kygeonet.ky.gov/) or
 * [Kentucky Geoportal Home](http://kygisserver.ky.gov/geoportal/catalog/main/home.page)
-* Kentucky REST Service Endpoints Sources:
+#### Kentucky REST Service Endpoints Sources:
 * [ArcGIS Rest Services Directory](http://kyraster.ky.gov/arcgis/rest/services)
 * [ArcGIS Rest Service Directory/WGS84WM Services](http://kygisserver.ky.gov/arcgis/rest/services/WGS84WM_Services)
 * [ArcGIS Rest Service Directory](http://cedgis.ky.gov/arcgis/rest/services)
-* Indiana Specific Services:
+#### Indiana Specific Services:
 * [ArcGIS Rest Service Directory](http://maps.indiana.edu/arcgis/rest/services)
-* Ohio Specific Services:
+#### Ohio Specific Services:
 * [Ohio Spatial Data Infrastructure Rest Service Endpoints](https://ogrip.oit.ohio.gov/ServicesData/GEOhioSpatialInformationPortal/RESTServiceEndPoints.aspx)
-* General Interest Data:
+#### General Interest Data:
 * [MesoNet Oklahoma Monthly weather Summary.](https://www.mesonet.org/index.php/weather/station_monthly_summaries) For more information also visit the [Mesonet](https://www.mesonet.org/index.php) website.
 * [USGS National Map Download (TNM Download)](https://apps.nationalmap.gov/download/)
 * [USGS the National Map](https://viewer.nationalmap.gov/advanced-viewer/)
@@ -70,14 +70,17 @@
 * [Esri Press Desk Copy Request](https://esripress.esri.com/offers/deskcopy/index.cfm)
 * [Earth Resource Observation and Science (EROS) Center](https://www.usgs.gov/centers/eros)
 * [Earth Data by EOSDIS](https://earthdata.nasa.gov/)
+
+#### Michigan GIS Data:
 * [State of Michigan GIS Open Data](https://gis-michigan.opendata.arcgis.com/)
-* Satellite and Sensor Data:
+
+#### Satellite and Sensor Data:
 * [Earth Explorer](https://earthexplorer.usgs.gov/)
 * [Global Subset Tool: MODIS/VIIRS Land Products Subsets](https://modis.ornl.gov/cgi-bin/MODIS/global/subset.pl)
 * [Landsat Look Viewer](https://landsatlook.usgs.gov/) (Three different types of dataset download portals)
-* [Landsat Look Viewer](https://landsatlook.usgs.gov/viewer.html)
-* [Sentinel2Look Viewer](https://landsatlook.usgs.gov/sentinel2/viewer.html)
-* [Landlook Viewer](https://landlook.usgs.gov/viewer.html)
+  * [Landsat Look Viewer](https://landsatlook.usgs.gov/viewer.html)
+  * [Sentinel2Look Viewer](https://landsatlook.usgs.gov/sentinel2/viewer.html)
+  * [Landlook Viewer](https://landlook.usgs.gov/viewer.html)
 * [Landsat Mission](https://landsat.usgs.gov/), [Landsat NASA TV](https://www.nasa.gov/mission_pages/landsat/main/index.html), [Landsat Science](https://landsat.gsfc.nasa.gov/), [Landsat 8](https://landsat.usgs.gov/landsat-8)
 * [Multi-Resolution Land Characteristics Consortium (MRLC)](https://www.mrlc.gov/)
 * [Search Earth Data](https://search.earthdata.nasa.gov/search)
@@ -87,7 +90,9 @@
 * [EPA Services](https://geodata.epa.gov/arcgis/rest/services/)
 * [Row Path Finder](http://landsat.usgs.gov/tools_latlong.php) (WRS-2 Path/Row to Latitude/Longitude Converter).
 * [Mesonet Long-term Data](https://www.mesonet.org/index.php/weather/mesonet_data_files)
-* Ecosystem Geospatial Data (and selected Databases):
+
+
+## Ecosystem Geospatial Data (and selected Databases):
 
 * Note: This list is provided by US Geological Survey on March 2017 in one of their fliers during AAG Annual Conference and organized and categorized as they categorized in their flyer:
 
