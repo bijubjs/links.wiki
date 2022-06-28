@@ -70,10 +70,8 @@
 * [Esri Press Desk Copy Request](https://esripress.esri.com/offers/deskcopy/index.cfm)
 * [Earth Resource Observation and Science (EROS) Center](https://www.usgs.gov/centers/eros)
 * [Earth Data by EOSDIS](https://earthdata.nasa.gov/)
-
 #### Michigan GIS Data:
 * [State of Michigan GIS Open Data](https://gis-michigan.opendata.arcgis.com/)
-
 #### Satellite and Sensor Data:
 * [Earth Explorer](https://earthexplorer.usgs.gov/)
 * [Global Subset Tool: MODIS/VIIRS Land Products Subsets](https://modis.ornl.gov/cgi-bin/MODIS/global/subset.pl)
@@ -94,13 +92,13 @@
 ## Ecosystem Geospatial Data (and selected Databases):
 Note: This list is provided by US Geological Survey on March 2017 in one of their fliers during AAG Annual Conference and organized and categorized as they categorized in their flyer:
 
-* Good Starting Points:
+#### Good Starting Points:
 * [USGS Science Data Catalog](https://data.usgs.gov/datacatalog/): Search all USGS data. Search capabilities are limited for very large datasets.
 * [USGS Geospatial Data Source](https://www.usgs.gov/science-support/osqi/yes/resources-teachers/usgs-geospatial-data-sources#:~:text=%20USGS%20Geospatial%20Data%20Sources%20%201%20The,service%20endpoints%2C%20which%20contain%20REST%2C%20WMS%2C...%20More%20): Base layers (elevation, orthoimagery, hydrography, geographic names, boundaries, transportation, & structures), satellite imagery, digital topographic maps, bathymetry, geology, hazards, and bulk data.
 * [USGS Ecosystems Productions and Resources](https://www.usgs.gov/mission-areas/ecosystems): Databases that are related to ecosystem research.
 * [Global Ecosystems Viewer](https://rmgsc.cr.usgs.gov/ecosystems/dataviewer.shtml): Currently includes the U.S., South America, and Africa. All data is available through both a data viewer and prepackaged downloaded zip files.
 
-### Climate (Change) and CO2
+#### Climate (Change) and CO2
 * [Climate Data: NCEP-DOE Reanalysis II (R2), Subdaily, Daily and Monthly Data](https://climatedataguide.ucar.edu/climate-data/ncep-reanalysis-r2)
 * [Climate (Griddled Datasets): All](https://psl.noaa.gov/data/gridded/)
 * [CRU TS Gridded Precipitation and Other Meteorological Variables since 1901](https://climatedataguide.ucar.edu/climate-data/cru-ts-gridded-precipitation-and-other-meteorological-variables-1901)
@@ -111,31 +109,31 @@ Note: This list is provided by US Geological Survey on March 2017 in one of thei
 * [National Climate Change Viewer](https://www2.usgs.gov/landresources/lcs/nccv.asp): Maps showing historical and future climate projections from 30 of the downloaded models, for RCP emission scenarios 4.5 and 8.5
 * [The USGS Climate Geo Data Portal](https://cida.usgs.gov/gdp/): Downloaded climate projections and other data resources that are otherwise difficult to access and manipulate.
 
-## Wildfires:
+#### Wildfires:
 * [Landfires](https://landfire.cr.usgs.gov/): Over 20 national geospatial layers (eg. vegetation, fuel, disturbances), databases and ecological models for the U.S. and insular areas.
 * [USGS Fire Danger Forecast](https://www.usgs.gov/ecosystems/lcsp/fire-danger-forecast): Dynamic map interface uses satellite dasta to assess live fuel conditions for estimating fire danger.
 * [GeoMAC (Geospatial Multi-Agency Coordination)](https://geomac.gov/GeoMACTransition.shtml): Near real-time fire perimeter data. The wildfire community has assumed responsibility for providing wildfire information. The following outlines how each piece of information from GeoMAC has been transitioned. The [www.geomac.gov](https://www.geomac.gov/) [mapping application](https://maps.nwcg.gov/sa/#/%3F/39.8212/-96.2709/4) has been replaced by the following mapping application.  Data available at [rmgsc.cr.usgs.gov – /outgoing/GeoMAC/](https://rmgsc.cr.usgs.gov/outgoing/GeoMAC/) is available at the [following location](https://data-nifc.opendata.arcgis.com/).  The REST services available through [ArcGIS REST Services Directory](https://wildfire.cr.usgs.gov/ArcGIS/rest/services) are available at the [following location](https://data-nifc.opendata.arcgis.com/). Refer to the following [video](https://youtu.be/Ch2HQo8mhGo) for more information. Also read [Geospatial Multi-agency coordination (GeoMAC) wildland fire perimeters, 2008.](https://doi.org/10.3133/ds612)
 * [Federal Fire Occurrence Map Viewer](https://wildfire.cr.usgs.gov/firehistory/viewer/viewer.htm): Historical fire data from over 677,000 fire records collected by federal land management agencies for U.S. fires from 1980 through 2013.
 
-## Drought Monitoring:
+#### Drought Monitoring:
 * [Monitoring Vegetation Drought Stress](https://www.usgs.gov/core-science-systems/eros/droughtstress): Geospatial data related to drought conditions including satellite-based observations, streamflows, precipitation, and the U.S. Drought Monitor. Explore publication, science, data and tools in this website. [Vegetation Drought Response Index (VegDRI Map)](https://vegdri.unl.edu/Home.aspx) and [Method](https://www.usgs.gov/core-science-systems/eros/droughtstress/science/methods-vegdri?qt-science_center_objects=0#qt-science_center_objects).
 * [National Integrated Drought Information System](https://www.drought.gov/drought/): US drought portal for advancing drought science and preparedness across the nation. This website has several tools and databases related to droughts.
 
-## Satellite Imagery:
+#### Satellite Imagery:
 * [EarthExplorer](https://earthexplorer.usgs.gov/): Use this if you need a robust search engine and access to the data and the separate bands that make up a satellite image.
 * [Earth Resource Observation and Science (EROS) Center](https://www.usgs.gov/centers/eros).
 * [LandsatLook Viewer](https://landsatlook.usgs.gov/): Use this if you just want a color-corrected satellite image in jpg format for simple visual interpretation.
 * [Landsat Missions](https://www.usgs.gov/core-science-systems/nli/landsat): Since 1972, the joint NASA/ U.S. Geological Survey Landsat series of Earth Observation satellites have continuously acquired images of the Earth’s land surface, providing uninterrupted data to help land managers and policymakers make informed decisions about natural resources and the environment. Landsat is a part of the [USGS National Land Imaging (NLI) Program](https://www.usgs.gov/core-science-systems/national-land-imaging-program).
 * [Which landsat band do I use](https://www.usgs.gov/faqs/what-are-best-landsat-spectral-bands-use-my-research?qt-news_science_products=0#qt-news_science_products)? Helps users determine what bands of satellite sensors work best for image interpretation studies?
 
-## Land Covers and Soil:
+#### Land Covers and Soil:
 * [FAO Soil Portal (Harmonized World Soil Database V1.2)](http://www.fao.org/soils-portal/soil-survey/soil-maps-and-databases/harmonized-world-soil-database-v12/en/)
 * [Natural Resource Conservation Service, United States Department of Agriculture](https://www.nrcs.usda.gov/wps/portal/nrcs/site/national/home/). [Soil](https://www.nrcs.usda.gov/wps/portal/nrcs/site/soils/home/) is listed under topics. There are several other topics as well. [Web Soil Survey](https://websoilsurvey.sc.egov.usda.gov/App/WebSoilSurvey.aspx): Soil data and information produced by USDA’s National Cooperative Soil Survey. Web soil survey can be found inside topics “soil” in “NRCS” website. Several other databases and tools are available inside this website.
 * [Geochemical Maps for U.S. Soils:](https://www.americangeosciences.org/critical-issues/maps/interactive-map-chemistry-and-mineralogy-soils-united-states) This is interactive map. [USGS Mineral Resource Program](https://www.usgs.gov/energy-and-minerals/mineral-resources-program) has several similar data inside data and tools tab.
 * [Historical Database of the Global Environment](https://www.pbl.nl/en/image/links/hyde)
 * [National Land Cover Database](https://www.mrlc.gov/): Assess national land cover changes and trends across the U.S. from 2001-2016. Uses 16-class classification. The Multi-Resolution Land Characteristics (MRLC) consortium coordinates and generates consistent and relevant land cover information at the national scale for a wide variety of environmental, land management, and modeling applications.
 
-## Plants and Animals
+#### Plants and Animals
 * [The World Bird Database](https://avibase.bsc-eoc.org/avibase.jsp)
 * [EBird](https://ebird.org/home): The Cornell lab of Ornithology.
 * [Gap Analysis Program (GAP) Viewers:](https://www.usgs.gov/core-science-systems/science-analytics-and-synthesis/gap) Datasets for range and distribution of over 2000 species; Protected Area database of the U.S. and Landcover.
@@ -147,7 +145,7 @@ Note: This list is provided by US Geological Survey on March 2017 in one of thei
 * [Non-indigenous Aquatic Species Databases](https://nas.er.usgs.gov/): Spatially referenced biogeographic data. Query by state, country, drainage, HUC, or custom search.
 * [National Fish Habitat Partnership Data System](http://www.fishhabitat.org/): Use map viewers, map services, or direct data downloads. File format vary. Also see [Ecosystems](https://www.usgs.gov/mission-areas/ecosystems) and [fisheries program](https://www.usgs.gov/ecosystems/fisheries-program).
 
-## Water
+#### Water
 * [Water maps and GIS Data.](https://www.usgs.gov/mission-areas/water-resources/maps) Also see [Water Resources](https://www.usgs.gov/mission-areas/water-resources)
 * [National Hydrology Dataset (National Hydrography)](https://www.usgs.gov/core-science-systems/ngp/national-hydrography): Digital vector datasets for GIS. Includes watershed Boundary Dataset. This main page has tabs and sub-menus where data are available.
 * [National Water Information System, Mapper](https://maps.waterdata.usgs.gov/mapper/index.html) and [How to use Mapper](https://maps.waterdata.usgs.gov/mapper/instructions.html).
