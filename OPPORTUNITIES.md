@@ -126,7 +126,7 @@ Note: Having a specific list of GIS/RS-related job boards does not mean that oth
 * [USDA Funding](http://www.usda.gov/wps/portal/usda/usdahome)
 * [Washington Center for Equitable Growth](https://equitablegrowth.org/): Funds research related to economic inequality and growth for PhD and Post-Doc researchers.
 
-## Scholarship and Fellowships for Graduate and Undergraduate Students:
+## Scholarship and Fellowships for Students:
 * [American Sociological Association Grant and Fellowship](https://www.asanet.org/careers/grants-and-fellowships)
 * [Building Future Faculty Program, NC State University](https://diversity.ncsu.edu/building-future-faculty-program/)
 * [Cappex](https://www.cappex.com/)
@@ -172,9 +172,9 @@ Note: Having a specific list of GIS/RS-related job boards does not mean that oth
 * [Zintellect Available Opportunities](https://zintellect.com/Catalog)
 
 ## Research Funding for Nepal and Developing Countries:
-* [Friends of Nepal](https://www.friendsofnepal.com/cpages/welcome): US Peace Corps Nepal Volunteers and staffs came together to form a non-profit organization to run developmental and community support programs in Nepal. They provide funding in various sectors such as girls education, climate change, conservation, sustainability.
+* [Friends of Nepal](https://www.friendsofnepal.com/cpages/welcome): US Peace Corps Nepal Volunteers and staff came together to form a non-profit organization to run developmental and community support programs in Nepal. They provide funding in various sectors such as girls' education, climate change, conservation, and sustainability.
 * [NAPA Mini Research Grant](https://www.napaamericas.org/research-mini-grants.php)
-* [The Ruthford Foundation](https://www.rufford.org/) provides grants and fundings for natural resource conservation programs and pilot projects around the world.
+* [The Ruthford Foundation](https://www.rufford.org/) provides grants and funding for natural resource conservation programs and pilot projects around the world.
 * [SANDEE, ICIMOD](http://www.sandeeonline.org/index.php)
 * [Terra Viva Grants Directory](http://terravivagrants.org/)
 * [University Grant Commission, Nepal](http://www.ugcnepal.edu.np/)
