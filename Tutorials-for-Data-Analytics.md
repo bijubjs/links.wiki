@@ -133,22 +133,22 @@
 * [STHDTA: Statistical Tool for High-throughput data analysis](http://www.sthda.com/english/)
 * [Saga GIS Tutorials](https://sagatutorials.wordpress.com/)
 * [SQL and Microsoft Access Queries](https://support.office.com/en-us/article/Queries-93fb69b7-cfc1-4f3e-ab56-b0a01523bb50)
-* GIS and Remote Sensing Related Tutorials and Learning Resources:
 
-* Glossaries and Dictionaries:
+## GIS and Remote Sensing Related Tutorials and Learning Resources:
+### Glossaries and Dictionaries:
 * [National Geospatial Technology Center of Excellence (National GeoTech Center)](http://www.geotechcenter.org/)
 * [ESRI GIS Dictionary](https://support.esri.com/en/other-resources/gis-dictionary)
 * [LOJIC Glossary](https://www.lojic.org/glossary)
 * LANDSAT 8 Data User Handbook [Website Version](https://www.usgs.gov/land-resources/nli/landsat/landsat-8-data-users-handbook)
-* Online Courses and Training Videos and Reading Materials:
+### Online Courses and Training Videos and Reading Materials:
 * [ASPRS Films](https://www.asprs.org/news/asprs-films/asprs-films-viewer.html)
 * [ESRI Trainings and eLearning](https://www.esri.com/training/)
 * [Geospatial Revolution](http://geospatialrevolution.psu.edu/)
 * [GIS Geography](https://gisgeography.com/)
-* Tutorials (Remote Sensing):
+### Tutorials (Remote Sensing):
 * [Educational Resources of Natural Resource Canada](https://www.nrcan.gc.ca/earth-sciences/geomatics/satellite-imagery-air-photos/satellite-imagery-products/9271)
 * [Education: International Society for Photogrammetry and Remote Sensing](http://isprs.org/education/Default.aspx)
-* Certificates:
+### Certificates:
 * [ASPRS](https://www.asprs.org/Certification)
 * [GIS Certification Institute](https://www.gisci.org/)
 * [National Geospatial Intelligence Foundation](https://usgif.org/certification)
