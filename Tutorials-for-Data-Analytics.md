@@ -108,14 +108,15 @@
 
 ## SAS Based Resources and Tutorials:
 * [SAS Webinar](https://www.sas.com/en_us/webinars.html)
-### SAS Certification Program:
-  * [SAS Global Certification Program](https://www.sas.com/en_us/certification.html): This page has several SAS certification programs available on their website. Visit  [FAQs ](https://www.sas.com/en_us/certification/faq.html) for more details.
-  * [SAS Base Programming Certification Program](https://www.sas.com/en_us/certification/credentials/foundation-tools/base-programming-specialist.html): One of the SAS Foundational Certification Program.
-  * [SAS 9.4 Base programming Exam Content Guide](https://www.sas.com/en_us/certification/exam-content-guides/base-programming-specialist.html).
-  * [Six tips to prepare for SAS programming certification](https://blogs.sas.com/content/sastraining/2020/04/15/top-6-recommendations-for-sas-certification-preparation/)
 * [Structural Equation Modeling in SAS](https://support.sas.com/rnd/app/stat/procedures/StructuralEquations.html)
-* Links to Other Tutorials:
 
+#### SAS Certification Program:
+* [SAS Global Certification Program](https://www.sas.com/en_us/certification.html): This page has several SAS certification programs available on their website. Visit  [FAQs ](https://www.sas.com/en_us/certification/faq.html) for more details.
+* [SAS Base Programming Certification Program](https://www.sas.com/en_us/certification/credentials/foundation-tools/base-programming-specialist.html): One of the SAS Foundational Certification Program.
+* [SAS 9.4 Base programming Exam Content Guide](https://www.sas.com/en_us/certification/exam-content-guides/base-programming-specialist.html).
+* [Six tips to prepare for SAS programming certification](https://blogs.sas.com/content/sastraining/2020/04/15/top-6-recommendations-for-sas-certification-preparation/)
+
+## Links to Other Tutorials:
 * [Data Analytics](https://www.worldbank.org/en/research/dime/data-and-analytics): This link contains several resources from and beyond the world bank for data analytics.
 * [Data science tools for research (R, STATA, Python, SAS, SPSS, MPlus, NVivo](https://ssc.wisc.edu/sscc/pubs/stat.htm#dstr). Also Check [Social Science Computing Cooperative (SSCC) Website](https://ssc.wisc.edu/sscc/pubs/home.htm)
 * [Data Science, Purdue University](https://guides.lib.purdue.edu/DataScience/Home)
