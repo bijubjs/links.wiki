@@ -48,7 +48,7 @@
 * [Tutorial Kit](https://www.tutorialkart.com/)
 
 
-## Books and Tutorials for Data Science and Machine Learning [R, Python, SAS, STATA, SPSS, Github]:
+## Books and Tutorials for Data Science and Machine Learning:
 * [A very short course on Time Series](https://bookdown.org/rdpeng/timeseriesbook/a)
 * [Advanced Statistics and Machine Learning, Tutorial in R](http://r-statistics.co/)
 * [Applied Time Series Analysis (R)](https://nwfsc-timeseries.github.io/atsa-labs/). Also visit [Statistical Forecasting: Regression and Time Series Analysis](https://people.duke.edu/~rnau/411home.htm) from Duke University for theoretical background.
