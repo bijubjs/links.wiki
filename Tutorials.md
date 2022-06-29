@@ -1,5 +1,4 @@
 * ## MOOC and Online Learning Platforms/Courses:
-
 * [Coursera: Take the World’s Best Online Courses, Online](https://www.coursera.org/)
 * [Data Camp: Learn R, Python, SQL & Data Science Online](https://www.datacamp.com/)
 * [EdX: Free Online Courses from the World Best Universities](https://www.edx.org/)
@@ -23,8 +22,11 @@
 * [Stata Blog](https://blog.stata.com/): Check this blog for Stata Tutorials. They have so many tutorials available to analyze new data and recent trends.
 * [National Ecological Observatory Network (NEON) Sponsored by the National Science Foundation](https://www.neonscience.org/) (Go to resources of this website. There are several tutorials from the diverse field which might be useful.)
 * [Udacity](https://www.udacity.com/): The website claims that Udacity is the world’s fastest, most efficient way to master the skills tech companies want. 100% online, part-time & self-paced.
-## R Based Resources:
 
+## Latex-Based Resources
+* [Learn Latex](https://www.learnlatex.org/en/): Take your first steps with LaTeX, a document preparation system designed to produce high-quality typeset output.
+
+## R Based Resources:
 * [Advanced R](http://adv-r.had.co.nz/)
 * [Applied R](http://applied-r.com/)
 * [Empirical Research in Economics: Growing up with R](https://rdrr.io/cran/erer/)
@@ -41,8 +43,8 @@
 * [Stan](https://mc-stan.org/): Stan is a state-of-the-art platform for statistical modeling and high-performance statistical computation. Thousands of users rely on Stan for statistical modeling, data analysis, and prediction in the social, biological, and physical sciences, engineering, and business.
 * [Tutorial Kit](https://www.tutorialkart.com/)
 
-## Books and Tutorials for Data Science and Machine Learning [R, Python, SAS, STATA, SPSS, Github]:
 
+## Books and Tutorials for Data Science and Machine Learning [R, Python, SAS, STATA, SPSS, Github]:
 * [A very short course on Time Series](https://bookdown.org/rdpeng/timeseriesbook/a)
 * [Advanced Statistics and Machine Learning, Tutorial in R](http://r-statistics.co/)
 * [Applied Time Series Analysis (R)](https://nwfsc-timeseries.github.io/atsa-labs/). Also visit [Statistical Forecasting: Regression and Time Series Analysis](https://people.duke.edu/~rnau/411home.htm) from Duke University for theoretical background.
