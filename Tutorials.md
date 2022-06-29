@@ -23,8 +23,12 @@
 * [National Ecological Observatory Network (NEON) Sponsored by the National Science Foundation](https://www.neonscience.org/) (Go to resources of this website. There are several tutorials from the diverse field which might be useful.)
 * [Udacity](https://www.udacity.com/): The website claims that Udacity is the world’s fastest, most efficient way to master the skills tech companies want. 100% online, part-time & self-paced.
 
+
 ## Latex-Based Resources
 * [Learn Latex](https://www.learnlatex.org/en/): Take your first steps with LaTeX, a document preparation system designed to produce high-quality typeset output.
+* [LaTex: A guide to using LaTeX document preparation software by Penn State University](https://guides.libraries.psu.edu/latex)
+* [LaTex Tutorial](https://latex-tutorial.com/): LaTeX-Tutorial provides step-by-step lessons to learn how to use LaTeX in no time. It allows you to start creating beautiful documents for your reports, books, and papers through easy and simple tutorials.
+
 
 ## R Based Resources:
 * [Advanced R](http://adv-r.had.co.nz/)
@@ -126,8 +130,6 @@
 * [Easy Excel: #1 Excel Tutorials (claimed) on Net](http://www.excel-easy.com/)
 * [EndNote Tutorials](https://www.myendnoteweb.com/help/en_us/ENW/help.htm)
 * [Google Guide: Interactive Online Google Tutorial and References](http://www.googleguide.com/)
-* [LaTex: A guide to using LaTeX document preparation software by Penn State University](https://guides.libraries.psu.edu/latex)
-* [LaTex Tutorial](https://latex-tutorial.com/): LaTeX-Tutorial provides step-by-step lessons to learn how to use LaTeX in no time. It allows you to start creating beautiful documents for your reports, books, and papers through easy and simple tutorials.
 * [Learning Lab Pro:](https://university.business-science.io/p/learning-labs-pro) Resource for analyses and cutting-edge technology in a focused course format.
 * [Matlab and Simulink Training](https://matlabacademy.mathworks.com/)
 * [Python Tutorials, The](https://docs.python.org/3.10/tutorial/)
