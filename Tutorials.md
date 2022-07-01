@@ -74,6 +74,7 @@
 * [R for Data Science](https://r4ds.had.co.nz/)
 * [R Graphics Codebook](https://r-graphics.org/)
 * [R Graph Gallery, The](https://www.r-graph-gallery.com/)
+* [R Markdown Cookbook](https://bookdown.org/yihui/rmarkdown-cookbook/)
 * [R Markdown: The Definitive Guide](https://bookdown.org/yihui/rmarkdown/)
 * [Research Method and Statical Analysis](https://sites.google.com/site/statsr4us/)
 * [RSpatialData: Collection of data source and tutorials on visualization spatial data in R](https://rspatialdata.github.io/index.html)
